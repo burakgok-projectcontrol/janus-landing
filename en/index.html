@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en" class="flat">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Janus | Measure the past, manage the future</title>
+  <meta name="description" content="Janus is a project control platform for construction. It brings ERP costs, the schedule and bill of quantities (BOQ) items into one model.">
+  <meta name="theme-color" content="#01070F">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://januscontrol.com/en/">
+  <link rel="alternate" hreflang="tr" href="https://januscontrol.com/">
+  <link rel="alternate" hreflang="en" href="https://januscontrol.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://januscontrol.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Janus">
+  <meta property="og:title" content="Janus | Measure the past, manage the future">
+  <meta property="og:description" content="Janus is a project control platform for construction. It brings ERP costs, the schedule and bill of quantities (BOQ) items into one model.">
+  <meta property="og:url" content="https://januscontrol.com/en/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://januscontrol.com/og-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Janus","url":"https://januscontrol.com/en/","description":"Janus is a project control platform for construction. It brings ERP costs, the schedule and bill of quantities (BOQ) items into one model.","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":["tr","en"],"publisher":{"@type":"Organization","name":"NABU Intelligence","url":"https://nabu-intelligence.com/"}}</script>
+  <script>document.documentElement.classList.replace('flat', 'live')</script>
+  <script type="module" crossorigin src="/assets/main-Dfudg3Et.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/style-DezP7YVT.css">
+</head>
+<body class="home">
+  <a class="skip" href="#product">Skip to content</a>
+  <header>
+    <a class="brand" href="#top" aria-label="Janus home"><svg class="mark" viewBox="0 10 120 100" fill="none" stroke-linecap="round" aria-hidden="true"><defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35C7E8"/><stop offset="1" stop-color="#3478F6"/></linearGradient><radialGradient id="hc"><stop offset=".2" stop-color="#35C7E8" stop-opacity=".85"/><stop offset="1" stop-color="#35C7E8" stop-opacity="0"/></radialGradient></defs><circle cx="60" cy="60" r="48" stroke="#e6edf7" stroke-width=".8" opacity=".18"/><path d="M50 16A44 44 0 0 0 50 104" stroke="#e6edf7" stroke-width="9"/><path d="M70 16A44 44 0 0 1 70 104" stroke="url(#hg)" stroke-width="9"/><path d="M52 36A26 26 0 0 0 52 84" stroke="#e6edf7" stroke-width="2.5" opacity=".4"/><path d="M68 36A26 26 0 0 1 68 84" stroke="#35C7E8" stroke-width="2.5" stroke-dasharray="3 5" opacity=".7"/><circle cx="60" cy="60" r="17" fill="url(#hc)"/><circle cx="60" cy="60" r="5.5" fill="#ecfeff"/></svg><span>Janus</span></a>
+    <nav aria-label="Main menu">
+      <span class="links"><a class="link" href="#product">Product</a><a class="link" href="#ai">AI</a><a class="link" href="#security">Security</a><a class="link parent" href="https://nabu-intelligence.com/en/" target="_blank" rel="noopener">A NABU Intelligence product<span class="sr"> (opens in a new tab)</span></a></span>
+      <span class="lang" role="group" aria-label="Language"><a href="/" hreflang="tr" lang="tr">TR</a><span aria-current="true">EN</span></span>
+      <a class="button small" href="#demo">Request a demo</a>
+      <details class="menu"><summary aria-label="Menu"><i></i></summary><div><a class="link only-narrow" href="#demo">Request a demo</a><a class="link" href="#product">Product</a><a class="link" href="#ai">AI</a><a class="link" href="#security">Security</a><a class="link parent" href="https://nabu-intelligence.com/en/" target="_blank" rel="noopener">A NABU Intelligence product<span class="sr"> (opens in a new tab)</span></a></div></details>
+    </nav>
+  </header>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="labels" id="labels" aria-hidden="true"><span class="l0">ERP cost</span><span class="l1">Schedule</span><span class="l2">BOQ items</span><span class="l3">One control model</span></div>
+  <div class="tags" id="tags" aria-hidden="true"><div data-for="dam"><span data-t="pv">Planned (PV)</span><span data-t="ev">Earned (EV)</span><span data-t="ac">Spent (AC)</span><span data-t="today">Today, month 11</span><span data-t="sv">+1.7 points: ahead of plan</span><span data-t="cv">+2.3 points: within budget</span><span data-t="fc">Forecast</span><span data-t="p50">50%</span><span data-t="p100">100%</span><span data-t="m0">0</span><span data-t="m5">5</span><span data-t="m10">10</span><span data-t="m15">15</span><span data-t="m20">month 20</span></div><div data-for="airport"><span data-t="pv">Planned (PV)</span><span data-t="ev">Earned (EV)</span><span data-t="today">Today, month 14</span><span data-t="es">Earned schedule (ES)</span><span data-t="late">1.5 months behind</span><span data-t="plan">Plan: month 24</span><span data-t="finish">At this rate: month 27</span><span data-t="p50">50%</span><span data-t="p100">100%</span><span data-t="m0">0</span><span data-t="m6">6</span><span data-t="m12">12</span><span data-t="m18">18</span><span data-t="m24">month 24</span></div><div data-for="metro"><span data-t="rev">Earned revenue</span><span data-t="cost">Actual cost</span><span data-t="plan">Planned cost</span><span data-t="margin">Margin</span><span data-t="bill">Billed</span><span data-t="rock">Hard rock: margin gone</span><span data-t="today">Today, ring 540</span><span data-t="m0">0</span><span data-t="m3">3</span><span data-t="m6">6</span><span data-t="m9">9</span><span data-t="m12">month 12</span></div><div data-for="tower"><span data-t="ev">Earned (EV) 60%</span><span data-t="ac">Spent (AC) 65%</span><span data-t="bac">Budget (BAC) 100%</span><span data-t="cv">5.2 points overspent</span><span data-t="etc">Forecast for the rest</span><span data-t="over">+8.7% over</span><span data-t="eac">Estimate (EAC) 109%</span></div><div data-for="security"><span data-t="a">Company isolation</span><span data-t="b">Role-based permissions</span><span data-t="c">Audit log</span><span data-t="o">Other companies</span></div></div>
+  <nav class="rail" id="rail" aria-label="Story"><a href="#dam"><span>Dam</span><i><b></b></i></a><a href="#airport"><span>Airport</span><i><b></b></i></a><a href="#metro"><span>Metro</span><i><b></b></i></a><a href="#tower"><span>Tower</span><i><b></b></i></a></nav>
+  <main id="main">
+    <section class="hero" id="top" data-at="0">
+      <div class="copy">
+        <h1>Measure the past,<br>manage the future<i>.</i></h1>
+        <p>Janus brings the cost, revenue and schedule of construction projects into one model. You see variance before the month closes.</p>
+        <div class="actions"><a class="button" href="#demo">Request a demo</a><a class="text-link" href="#model">How it works</a></div>
+      </div>
+    </section>
+    <section class="stop" id="model" data-at="1">
+      <div class="stage"><div class="copy"><h2>Three sources, one model<i>.</i></h2><p>Janus does not replace your ERP or planning software. It brings their cost and schedule data together with your bill of quantities (BOQ) in a single model.</p></div></div>
+    </section>
+    <section class="stop site" id="dam" data-at="2">
+      <div class="stage">
+        <div class="stills"><img src="/stills/dam.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Arch dam"><img src="/stills/dam-en.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Earned value chart of the dam"></div>
+        <div class="copy">
+          <p class="count"><span>Dam</span> <b data-count>20 / 20</b> months</p>
+          <div class="beats">
+            <div class="beat on"><h2>Every block is a value</h2><p>As the dam rises, Janus links every piece of work to a bill of quantities (BOQ) item and an activity. Progress is measured on site.</p></div>
+            <div class="beat"><h3>Planned, earned, spent</h3><p>The placed blocks turn into monthly columns. Three curves share one chart: what was planned, what was earned, what was spent.</p>
+              <dl class="kpi"><div data-tone="good"><dt>SPI (schedule performance)</dt><dd><b>1.03</b><span>Earned ÷ planned. Above 1: ahead of plan.</span></dd></div><div data-tone="good"><dt>CPI (cost performance)</dt><dd><b>1.04</b><span>Earned ÷ spent. Above 1: within budget.</span></dd></div></dl><p class="note">Sample scenario</p></div>
+            <div class="beat"><h3>Ahead of plan, within budget</h3><p>The dam is completed and the reservoir fills. When a project goes well, Janus shows the evidence.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="stop site" id="airport" data-at="3">
+      <div class="stage">
+        <div class="stills"><img src="/stills/airport.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Airport terminal with a wave roof"><img src="/stills/airport-en.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Earned schedule chart of the airport"></div>
+        <div class="copy">
+          <p class="count"><span>Airport</span> <b data-count>24 / 24</b> months</p>
+          <div class="beats">
+            <div class="beat on"><h2>Terminal, apron and tower at once</h2><p>Different work packages progress in parallel. Janus brings the cost of each one from the ERP down to activities and BOQ items.</p></div>
+            <div class="beat"><h3>Delay, in months</h3><p>The plan expected today’s progress in month 12.5. Earned Schedule (ES) states the difference in time, not in money.</p>
+              <dl class="kpi"><div data-tone="warn"><dt>SPI(t) (time performance)</dt><dd><b>0.89</b><span>Time earned ÷ time passed: 12.5 ÷ 14 months.</span></dd></div><div data-tone="bad"><dt>Delay</dt><dd><b>1.5 months</b><span>Today is month 14, earned 12.5.</span></dd></div><div data-tone="warn"><dt>Finish at this rate</dt><dd><b>month 27</b><span>The plan was month 24.</span></dd></div></dl><p class="note">Sample scenario</p></div>
+            <div class="beat"><h3>A delay caught early can be recovered</h3><p>The roof closes, the front is glazed and the first aircraft dock.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="stop site" id="metro" data-at="4">
+      <div class="stage">
+        <div class="stills"><img src="/stills/metro.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Section through a metro tunnel and station"><img src="/stills/metro-en.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Monthly revenue, cost and margin chart of the metro"></div>
+        <div class="copy">
+          <p class="count"><span>Metro</span> <b data-count>1,200 / 1,200</b> rings</p>
+          <div class="beats">
+            <div class="beat on"><h2>Every ring is a billing item</h2><p>The TBM (tunnel boring machine) builds new rings every day. Janus links each ring to a BOQ item and calculates earned revenue metre by metre.</p></div>
+            <div class="beat"><h3>Earned, billed, spent</h3><p>Columns show the revenue earned in the month, the yellow line the actual cost. In hard rock the machine slowed down, cost passed the plan and the margin melted.</p>
+              <dl class="kpi"><div data-tone="warn"><dt>Earned margin</dt><dd><b>8.4%</b><span>(Revenue − cost) ÷ revenue. The plan was 12%.</span></dd></div><div data-tone=""><dt>Unbilled work</dt><dd><b>6.0%</b><span>Earned revenue − progress billing.</span></dd></div></dl><p class="note">Sample scenario</p></div>
+            <div class="beat"><h3>Profitability, item by item</h3><p>The tunnel is finished and the first train arrives. Janus keeps showing which items make money and which eat into it.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="stop site" id="tower" data-at="5">
+      <div class="stage">
+        <div class="stills"><img src="/stills/tower.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Terraced tower"><img src="/stills/tower-en.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Budget and estimate at completion chart of the tower"></div>
+        <div class="copy">
+          <p class="count"><span>Tower</span> <b data-count>20 / 20</b> floors</p>
+          <div class="beats">
+            <div class="beat on"><h2>Cost, floor by floor</h2><p>Every day the tower crane lifts loads to a new floor. Janus tracks each floor’s budget, timesheets and actual cost.</p></div>
+            <div class="beat"><h3>What will it cost at this rate?</h3><p>12 floors are done: 60% of the work is earned, 65% of the budget is spent. If the rest runs at the same efficiency, the result passes the budget.</p>
+              <dl class="kpi"><div data-tone="warn"><dt>CPI (cost performance)</dt><dd><b>0.92</b><span>Earned ÷ spent: 60% ÷ 65%.</span></dd></div><div data-tone="warn"><dt>EAC (estimate at completion)</dt><dd><b>109%</b><span>Budget ÷ CPI: 100% ÷ 0.92.</span></dd></div><div data-tone="bad"><dt>Over budget</dt><dd><b>+8.7%</b><span>EAC − budget (BAC).</span></dd></div></dl><p class="note">Sample scenario</p></div>
+            <div class="beat"><h3>Knowing the result today</h3><p>The building is completed and the lights come on. The result surprises nobody, because it was visible at floor 12.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="plain tour" id="product" data-at="6">
+      <div class="intro"><h2>The layer between ERP and planning<i>.</i></h2><p>Revenue is tracked on the BOQ item, time and cost on the activity. Janus links the two.</p></div>
+      <ol class="steps" aria-label="Janus screens">
+        <li class="on" style="--i:0"><div class="say"><h3>Every item meets its activity</h3><p>A BOQ item is linked to one or more activities with weights. Unmapped and double-counted amounts are reported separately.</p></div><button type="button" class="shot" aria-label="Enlarge the screen: Every item meets its activity"><span class="screen"><img src="/screens/en/mapping.webp" srcset="/screens/en/mapping-sm.webp 960w, /screens/en/mapping.webp 1920w" sizes="(max-width: 900px) 94vw, 62vw" width="1920" height="1200" loading="lazy" decoding="async" alt="Every item meets its activity"><svg class="spot" viewBox="0 0 160 100" aria-hidden="true"><rect x="63.2" y="17.5" width="13.600000000000001" height="72" rx="1.2" pathLength="1"/></svg><i class="scan"></i></span></button></li>
+        <li style="--i:1"><div class="say"><h3>No blank page for the control plan</h3><p>Janus proposes a work breakdown structure (WBS) and activities from the BOQ. Nothing goes live until you approve it.</p></div><button type="button" class="shot" aria-label="Enlarge the screen: No blank page for the control plan"><span class="screen"><img src="/screens/en/ai-plan.webp" srcset="/screens/en/ai-plan-sm.webp 960w, /screens/en/ai-plan.webp 1920w" sizes="(max-width: 900px) 94vw, 62vw" width="1920" height="1200" loading="lazy" decoding="async" alt="No blank page for the control plan"><svg class="spot" viewBox="0 0 160 100" aria-hidden="true"><rect x="2.4000000000000004" y="25.5" width="57.6" height="11" rx="1.2" pathLength="1"/></svg><i class="scan"></i></span></button></li>
+        <li style="--i:2"><div class="say"><h3>ERP cost finds its place</h3><p>Cost lines land on activities and BOQ items. Unresolved or double-counted amounts are never hidden.</p></div><button type="button" class="shot" aria-label="Enlarge the screen: ERP cost finds its place"><span class="screen"><img src="/screens/en/actuals.webp" srcset="/screens/en/actuals-sm.webp 960w, /screens/en/actuals.webp 1920w" sizes="(max-width: 900px) 94vw, 62vw" width="1920" height="1200" loading="lazy" decoding="async" alt="ERP cost finds its place"><svg class="spot" viewBox="0 0 160 100" aria-hidden="true"><rect x="108.80000000000001" y="25.5" width="20.8" height="9" rx="1.2" pathLength="1"/></svg><i class="scan"></i></span></button></li>
+        <li style="--i:3"><div class="say"><h3>See where the variance is</h3><p>Cost and schedule performance on one map, section by section. Crossing a threshold raises a rule-based alert.</p></div><button type="button" class="shot" aria-label="Enlarge the screen: See where the variance is"><span class="screen"><img src="/screens/en/evm.webp" srcset="/screens/en/evm-sm.webp 960w, /screens/en/evm.webp 1920w" sizes="(max-width: 900px) 94vw, 62vw" width="1920" height="1200" loading="lazy" decoding="async" alt="See where the variance is"><svg class="spot" viewBox="0 0 160 100" aria-hidden="true"><rect x="83.2" y="49" width="74.4" height="50" rx="1.2" pathLength="1"/></svg><i class="scan"></i></span></button></li>
+        <li style="--i:4"><div class="say"><h3>Where will it end at this rate?</h3><p>Final profit, finish date, best and worst case on one screen.</p></div><button type="button" class="shot" aria-label="Enlarge the screen: Where will it end at this rate?"><span class="screen"><img src="/screens/en/dashboard.webp" srcset="/screens/en/dashboard-sm.webp 960w, /screens/en/dashboard.webp 1920w" sizes="(max-width: 900px) 94vw, 62vw" width="1920" height="1200" loading="lazy" decoding="async" alt="Where will it end at this rate?"><svg class="spot" viewBox="0 0 160 100" aria-hidden="true"><rect x="2.2399999999999998" y="40.5" width="73.60000000000001" height="14" rx="1.2" pathLength="1"/></svg><i class="scan"></i></span></button></li>
+        <li style="--i:5"><div class="say"><h3>The month closes with an approved report</h3><p>The system fills in every figure of the period report. Once approved it is frozen as the month’s record and shared as a PDF.</p></div><button type="button" class="shot" aria-label="Enlarge the screen: The month closes with an approved report"><span class="screen"><img src="/screens/en/report.webp" srcset="/screens/en/report-sm.webp 960w, /screens/en/report.webp 1920w" sizes="(max-width: 900px) 94vw, 62vw" width="1920" height="1200" loading="lazy" decoding="async" alt="The month closes with an approved report"><svg class="spot" viewBox="0 0 160 100" aria-hidden="true"><rect x="2.2399999999999998" y="58" width="75.2" height="15" rx="1.2" pathLength="1"/></svg><i class="scan"></i></span></button></li>
+      </ol>
+      <p class="cap">Sample project data: Port of İzmir Expansion (sample)</p>
+      <p class="also">Also included: subcontractor management, granular permissions, guided tours, Turkish and English interface, local currency and USD, Excel import and export.</p>
+    </section>
+    <section class="plain ai" id="ai" data-at="7">
+      <div class="side"><h2>The system calculates, AI interprets<i>.</i></h2><p>Cost, progress and indices are calculated on the server. AI interprets the results and prepares suggestions and drafts.</p>
+        <dl><div><dt>Draft first, then approval</dt><dd>AI suggestions go to a staging area. Only what you accept is applied.</dd></div><div><dt>Data boundary</dt><dd>AI receives codes, descriptions, units and quantities. Unit prices and amounts are not sent by default.</dd></div><div><dt>Provider-independent</dt><dd>Your company sets up its own AI connection. Without one, the rule-based results still work.</dd></div></dl></div>
+      <figure class="chat">
+        <div class="bar"><svg class="mark" viewBox="0 10 120 100" fill="none" stroke-linecap="round" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35C7E8"/><stop offset="1" stop-color="#3478F6"/></linearGradient><radialGradient id="cc"><stop offset=".2" stop-color="#35C7E8" stop-opacity=".85"/><stop offset="1" stop-color="#35C7E8" stop-opacity="0"/></radialGradient></defs><circle cx="60" cy="60" r="48" stroke="#e6edf7" stroke-width=".8" opacity=".18"/><path d="M50 16A44 44 0 0 0 50 104" stroke="#e6edf7" stroke-width="9"/><path d="M70 16A44 44 0 0 1 70 104" stroke="url(#cg)" stroke-width="9"/><path d="M52 36A26 26 0 0 0 52 84" stroke="#e6edf7" stroke-width="2.5" opacity=".4"/><path d="M68 36A26 26 0 0 1 68 84" stroke="#35C7E8" stroke-width="2.5" stroke-dasharray="3 5" opacity=".7"/><circle cx="60" cy="60" r="17" fill="url(#cc)"/><circle cx="60" cy="60" r="5.5" fill="#ecfeff"/></svg><b>Janus Assistant</b><span>Port of İzmir (sample), October 2026</span></div>
+        <p class="q">Where does the cost variance in this project come from?</p>
+        <p class="pick">Reports picked: monthly earned value, cost overrun by activity</p>
+        <div class="calc"><span>Calculated on the server</span><dl><div><dt>CPI (cost performance)</dt><dd>0.93</dd></div><div><dt>EAC (estimate at completion)</dt><dd>₺4,423M</dd></div><div><dt>VAC (variance at completion)</dt><dd>−₺304M</dd></div></dl></div>
+        <div class="ans"><span>AI commentary</span><p>The project is running over budget. The items that stand out with a low CPI are steel pipe pile supply (04.01.01) and breakwater core fill (05.01.01). Review the unit cost of the pile items together with procurement.</p></div>
+        <figcaption>Sample answer built from the sample project’s data.</figcaption>
+      </figure>
+    </section>
+    <section class="stop security" id="security" data-at="8">
+      <div class="stage">
+        <img class="still" src="/stills/security-en.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Three layers around the data core: company isolation, role-based permissions, audit log">
+        <div class="copy"><h2>Your data stays within your company<i>.</i></h2><p>Three layers surround your data. A request reaches it only by passing all three.</p>
+          <ol><li><h3>Company isolation</h3><p>Each company’s data is separated both in the application and in the database with row-level security (RLS).</p></li><li><h3>Role-based permissions</h3><p>You grant access per screen and action, with company roles and project exceptions.</p></li><li><h3>Audit log</h3><p>Important actions and permission changes are recorded with the user and the time.</p></li></ol></div>
+      </div>
+    </section>
+    <section class="stop why" id="why" data-at="9">
+      <div class="stage"><div class="copy"><h2>One face to the past, one to the future<i>.</i></h2><p>The Roman god Janus has two faces. So does project control: one eye on completed quantities and effort spent, the other on the risks ahead and the goal.</p></div></div>
+    </section>
+    <section class="plain demo" id="demo" data-at="10">
+      <div class="side"><h2>Let’s look at your projects together<i>.</i></h2><p>We will show you Janus built around the structure of your own project data.</p><p class="direct">Prefer to write directly?<br><a href="mailto:info@nabu-intelligence.com?subject=Janus%20demo%20request">info@nabu-intelligence.com</a></p></div>
+      <form id="form" novalidate data-to="https://script.google.com/macros/s/AKfycbzt1Pe2YUooXqqCVCJpjWHZOkV-yXtmm8yv-XXYl_2Um0q1gq_z_JvE3n4IdXHsc9N2/exec" data-mail="info@nabu-intelligence.com" data-msg="{&quot;name&quot;:&quot;Please enter your name.&quot;,&quot;company&quot;:&quot;Please enter your company.&quot;,&quot;email&quot;:&quot;Please enter a valid email address.&quot;,&quot;kvkk&quot;:&quot;Please tick the consent box to continue.&quot;,&quot;sending&quot;:&quot;Sending…&quot;,&quot;ok&quot;:&quot;Thank you, your request reached us. We will get back to you shortly.&quot;,&quot;err&quot;:&quot;Could not send. Your input is kept. Try again or write to us directly:&quot;}">
+        <div class="f f-name"><label for="d-name">Full name</label><input id="d-name" name="name" type="text" autocomplete="name" maxlength="120" required aria-describedby="d-name-e"><p class="e" id="d-name-e"></p></div>
+        <div class="f f-company"><label for="d-company">Company</label><input id="d-company" name="company" type="text" autocomplete="organization" maxlength="120" required aria-describedby="d-company-e"><p class="e" id="d-company-e"></p></div>
+        <div class="f f-email"><label for="d-email">Email</label><input id="d-email" name="email" type="email" autocomplete="email" maxlength="160" required aria-describedby="d-email-e"><p class="e" id="d-email-e"></p></div>
+        <div class="f f-phone"><label for="d-phone">Phone <small>(optional)</small></label><input id="d-phone" name="phone" type="tel" autocomplete="tel" maxlength="30"></div>
+        <div class="f f-role"><label for="d-role">Job title <small>(optional)</small></label><input id="d-role" name="role" type="text" autocomplete="organization-title" maxlength="120"></div>
+        <div class="f f-message"><label for="d-message">Message <small>(optional)</small></label><textarea id="d-message" name="message" rows="3" maxlength="1500"></textarea></div>
+        <div class="f f-kvkk"><input id="d-kvkk" name="kvkk" type="checkbox" required aria-describedby="d-kvkk-e"><label for="d-kvkk">I agree that my personal data is processed to respond to my demo request.</label><p class="e" id="d-kvkk-e"></p></div>
+        <div class="trap" aria-hidden="true"><label>Website <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+        <div class="f f-send"><button class="button" type="submit">Request a demo</button><p id="status" role="status" aria-live="polite"></p></div>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <div class="who"><svg class="mark" viewBox="0 10 120 100" fill="none" stroke-linecap="round" aria-hidden="true"><defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35C7E8"/><stop offset="1" stop-color="#3478F6"/></linearGradient><radialGradient id="gc"><stop offset=".2" stop-color="#35C7E8" stop-opacity=".85"/><stop offset="1" stop-color="#35C7E8" stop-opacity="0"/></radialGradient></defs><circle cx="60" cy="60" r="48" stroke="#e6edf7" stroke-width=".8" opacity=".18"/><path d="M50 16A44 44 0 0 0 50 104" stroke="#e6edf7" stroke-width="9"/><path d="M70 16A44 44 0 0 1 70 104" stroke="url(#gg)" stroke-width="9"/><path d="M52 36A26 26 0 0 0 52 84" stroke="#e6edf7" stroke-width="2.5" opacity=".4"/><path d="M68 36A26 26 0 0 1 68 84" stroke="#35C7E8" stroke-width="2.5" stroke-dasharray="3 5" opacity=".7"/><circle cx="60" cy="60" r="17" fill="url(#gc)"/><circle cx="60" cy="60" r="5.5" fill="#ecfeff"/></svg><p><b>Janus</b><br>Project control platform for construction</p></div>
+    <a class="by" href="https://nabu-intelligence.com/en/" target="_blank" rel="noopener"><svg class="nabu" viewBox="100 40 1090 200" role="img" aria-label="NABU Intelligence"><g transform="translate(100 44) scale(.24)"><path d="M130 806L650 479L650 372C650 290 602 238 522 235L522 400L215 573C146 612 118 660 118 722C118 754 123 782 130 806Z" fill="#fff"/><path d="M555 178L685 95C748 110 775 152 786 205C802 290 815 372 825 458L706 392C690 330 682 280 654 230C634 198 606 186 555 178Z" fill="#fff"/><path d="M823 440L1092 577L1092 723L838 586C828 540 824 490 823 440Z" fill="#5FEA85"/><path d="M638 548L1074 774C1040 826 990 844 938 840C892 836 850 814 810 792L638 704L342 880L185 822Z" fill="#fff"/></g><g transform="translate(-60 0)"><path d="M510 211V65H550L609 158V65H645V211H606L547 117V211ZM672 211L732 65H778L838 211H795L783 180H725L713 211ZM737 148H771L754 101ZM868 65H955C990 65 1006 80 1006 101C1006 117 997 129 981 135C1001 140 1013 153 1013 171C1013 196 995 211 958 211H868ZM907 92V123H945C960 123 967 118 967 108C967 97 960 92 945 92ZM907 150V184H949C965 184 973 178 973 167C973 156 965 150 949 150ZM1040 65H1080V144C1080 168 1090 180 1111 180C1132 180 1142 168 1142 144V65H1180V146C1180 191 1155 215 1110 215C1065 215 1040 191 1040 146Z" fill="#fff" fill-rule="evenodd"/></g></svg><span>Janus is a NABU Intelligence product.</span><span class="sr"> (opens in a new tab)</span></a>
+    <a class="mail" href="mailto:info@nabu-intelligence.com">info@nabu-intelligence.com</a>
+    <p class="small">Project values in the animations are illustrative (sample scenario).</p>
+  </footer>
+  <dialog id="zoom" aria-label="Enlarge the screen"><button type="button" class="button small">Close</button><div><img alt=""></div></dialog>
+</body>
+</html>
